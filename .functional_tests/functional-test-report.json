@@ -1,0 +1,586 @@
+{
+  "jobId": "default",
+  "status": "ready",
+  "applicationProfile": {
+    "applicationType": "LEGACY_ENTERPRISE_APPLICATION",
+    "frameworkSignals": {
+      "springBoot": false,
+      "restController": false,
+      "mvcController": false,
+      "uiFramework": "JSP",
+      "legacyEnterprise": true,
+      "openApiSpec": null,
+      "springBootPackage": ""
+    },
+    "recommendedFunctionalTools": [
+      "PLAYWRIGHT",
+      "SELENIUM"
+    ],
+    "endpoints": [],
+    "uiRoutes": [
+      "/admin/doctor.jsp",
+      "/admin/edit_doctor.jsp",
+      "/admin/index.jsp",
+      "/admin/patient.jsp",
+      "/admin/view_doctor.jsp",
+      "/admin_login.jsp",
+      "/change_password.jsp",
+      "/doctor/comment.jsp",
+      "/doctor/edit_profile.jsp",
+      "/doctor/index.jsp",
+      "/doctor/patient.jsp",
+      "/doctor_login.jsp",
+      "/index.jsp",
+      "/signup.jsp",
+      "/user_appointment.jsp",
+      "/user_login.jsp",
+      "/view_appointment.jsp"
+    ],
+    "runtime": {
+      "requiresServerStartup": true,
+      "defaultPort": 8080,
+      "allocatedPort": 58386,
+      "baseUrl": "http://127.0.0.1:58386"
+    }
+  },
+  "testPlan": {
+    "strategy": "template_rendered_from_project_profile",
+    "planning": {
+      "mode": "deterministic_profile",
+      "llmEnhanced": false,
+      "schemaVersion": "functional-test-plan.v1",
+      "message": "Generated from static project analysis and stable templates. LLM enhancement can add richer user-flow actions when enabled.",
+      "llmProvider": "groq",
+      "llmMessage": "LLM returned no valid additional functional tests; deterministic plan retained."
+    },
+    "tests": [
+      {
+        "name": "UI route /admin/doctor.jsp loads",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/admin/doctor.jsp",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "simulated"
+      },
+      {
+        "name": "Legacy route /admin/doctor.jsp loads",
+        "tool": "SELENIUM",
+        "type": "legacy-ui",
+        "route": "/admin/doctor.jsp",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "simulated"
+      },
+      {
+        "name": "UI route /admin/edit_doctor.jsp loads",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/admin/edit_doctor.jsp",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "simulated"
+      },
+      {
+        "name": "Legacy route /admin/edit_doctor.jsp loads",
+        "tool": "SELENIUM",
+        "type": "legacy-ui",
+        "route": "/admin/edit_doctor.jsp",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "simulated"
+      },
+      {
+        "name": "UI route /admin/index.jsp loads",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/admin/index.jsp",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "simulated"
+      },
+      {
+        "name": "Legacy route /admin/index.jsp loads",
+        "tool": "SELENIUM",
+        "type": "legacy-ui",
+        "route": "/admin/index.jsp",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "simulated"
+      },
+      {
+        "name": "UI route /admin/patient.jsp loads",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/admin/patient.jsp",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "simulated"
+      },
+      {
+        "name": "Legacy route /admin/patient.jsp loads",
+        "tool": "SELENIUM",
+        "type": "legacy-ui",
+        "route": "/admin/patient.jsp",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "simulated"
+      },
+      {
+        "name": "UI route /admin/view_doctor.jsp loads",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/admin/view_doctor.jsp",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "simulated"
+      },
+      {
+        "name": "Legacy route /admin/view_doctor.jsp loads",
+        "tool": "SELENIUM",
+        "type": "legacy-ui",
+        "route": "/admin/view_doctor.jsp",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "simulated"
+      },
+      {
+        "name": "UI route /admin_login.jsp loads",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/admin_login.jsp",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "simulated"
+      },
+      {
+        "name": "Legacy route /admin_login.jsp loads",
+        "tool": "SELENIUM",
+        "type": "legacy-ui",
+        "route": "/admin_login.jsp",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "simulated"
+      },
+      {
+        "name": "UI route /change_password.jsp loads",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/change_password.jsp",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "simulated"
+      },
+      {
+        "name": "Legacy route /change_password.jsp loads",
+        "tool": "SELENIUM",
+        "type": "legacy-ui",
+        "route": "/change_password.jsp",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "simulated"
+      },
+      {
+        "name": "UI route /doctor/comment.jsp loads",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/doctor/comment.jsp",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "simulated"
+      },
+      {
+        "name": "Legacy route /doctor/comment.jsp loads",
+        "tool": "SELENIUM",
+        "type": "legacy-ui",
+        "route": "/doctor/comment.jsp",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "simulated"
+      },
+      {
+        "name": "UI route /doctor/edit_profile.jsp loads",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/doctor/edit_profile.jsp",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "simulated"
+      },
+      {
+        "name": "Legacy route /doctor/edit_profile.jsp loads",
+        "tool": "SELENIUM",
+        "type": "legacy-ui",
+        "route": "/doctor/edit_profile.jsp",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "simulated"
+      },
+      {
+        "name": "UI route /doctor/index.jsp loads",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/doctor/index.jsp",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "simulated"
+      },
+      {
+        "name": "Legacy route /doctor/index.jsp loads",
+        "tool": "SELENIUM",
+        "type": "legacy-ui",
+        "route": "/doctor/index.jsp",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "simulated"
+      },
+      {
+        "name": "UI route /doctor/patient.jsp loads",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/doctor/patient.jsp",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "simulated"
+      },
+      {
+        "name": "Legacy route /doctor/patient.jsp loads",
+        "tool": "SELENIUM",
+        "type": "legacy-ui",
+        "route": "/doctor/patient.jsp",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "simulated"
+      },
+      {
+        "name": "UI route /doctor_login.jsp loads",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/doctor_login.jsp",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "simulated"
+      },
+      {
+        "name": "Legacy route /doctor_login.jsp loads",
+        "tool": "SELENIUM",
+        "type": "legacy-ui",
+        "route": "/doctor_login.jsp",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "simulated"
+      },
+      {
+        "name": "UI route /index.jsp loads",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/index.jsp",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "simulated"
+      },
+      {
+        "name": "Legacy route /index.jsp loads",
+        "tool": "SELENIUM",
+        "type": "legacy-ui",
+        "route": "/index.jsp",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "simulated"
+      },
+      {
+        "name": "UI route /signup.jsp loads",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/signup.jsp",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "simulated"
+      },
+      {
+        "name": "Legacy route /signup.jsp loads",
+        "tool": "SELENIUM",
+        "type": "legacy-ui",
+        "route": "/signup.jsp",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "simulated"
+      },
+      {
+        "name": "UI route /user_appointment.jsp loads",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/user_appointment.jsp",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "simulated"
+      },
+      {
+        "name": "Legacy route /user_appointment.jsp loads",
+        "tool": "SELENIUM",
+        "type": "legacy-ui",
+        "route": "/user_appointment.jsp",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "simulated"
+      },
+      {
+        "name": "UI route /user_login.jsp loads",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/user_login.jsp",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "simulated"
+      },
+      {
+        "name": "Legacy route /user_login.jsp loads",
+        "tool": "SELENIUM",
+        "type": "legacy-ui",
+        "route": "/user_login.jsp",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "simulated"
+      },
+      {
+        "name": "UI route /view_appointment.jsp loads",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/view_appointment.jsp",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "simulated"
+      },
+      {
+        "name": "Legacy route /view_appointment.jsp loads",
+        "tool": "SELENIUM",
+        "type": "legacy-ui",
+        "route": "/view_appointment.jsp",
+        "assertions": [
+          {
+            "type": "pageLoad"
+          }
+        ],
+        "status": "simulated"
+      }
+    ]
+  },
+  "generatedFiles": [
+    "C:\\migrations\\workspace_restores\\bc4750a5-e289-4297-9c81-5d4c8560c4e0\\tests-20260612-042846-1b9d7e54\\.functional_tests\\playwright\\functional.spec.ts",
+    "C:\\migrations\\workspace_restores\\bc4750a5-e289-4297-9c81-5d4c8560c4e0\\tests-20260612-042846-1b9d7e54\\.functional_tests\\playwright\\package.json",
+    "C:\\migrations\\workspace_restores\\bc4750a5-e289-4297-9c81-5d4c8560c4e0\\tests-20260612-042846-1b9d7e54\\.functional_tests\\playwright\\playwright.config.ts",
+    "C:\\migrations\\workspace_restores\\bc4750a5-e289-4297-9c81-5d4c8560c4e0\\tests-20260612-042846-1b9d7e54\\.functional_tests\\selenium\\src\\test\\java\\GeneratedSeleniumFunctionalTest.java",
+    "C:\\migrations\\workspace_restores\\bc4750a5-e289-4297-9c81-5d4c8560c4e0\\tests-20260612-042846-1b9d7e54\\.functional_tests\\selenium\\pom.xml"
+  ],
+  "runtime": {
+    "status": "ready",
+    "executionMode": "managed_runtime",
+    "containerRequired": false,
+    "containerAvailable": true,
+    "containerBinary": "C:\\Program Files\\Docker\\Docker\\resources\\bin\\docker.EXE",
+    "appStartCommand": "mvn org.eclipse.jetty:jetty-maven-plugin:9.4.44.v20210922:run -Djetty.http.port=58386 -Djetty.host=0.0.0.0",
+    "runnerCommands": [
+      {
+        "tool": "PLAYWRIGHT",
+        "command": "C:\\Program Files\\Docker\\Docker\\resources\\bin\\docker.EXE run --rm -v C:\\migrations\\workspace_restores\\bc4750a5-e289-4297-9c81-5d4c8560c4e0\\tests-20260612-042846-1b9d7e54\\.functional_tests:/work -w /work/playwright -e BASE_URL=http://host.docker.internal:58386 mcr.microsoft.com/playwright npx playwright test --reporter=junit --reporter=line"
+      },
+      {
+        "tool": "SELENIUM",
+        "command": "C:\\Program Files\\Docker\\Docker\\resources\\bin\\docker.EXE run --rm -p 4444:4444 selenium/standalone-chrome"
+      }
+    ],
+    "baseUrl": "http://127.0.0.1:58386",
+    "containerBaseUrl": "http://host.docker.internal:58386",
+    "message": "Functional test scripts generated. JavaAPEX will auto-provision browsers and run real tests on-host if Docker is unavailable."
+  },
+  "execution": {
+    "status": "simulated",
+    "message": "Functional test scripts generated; no automatic runner executed.",
+    "startup": {
+      "required": true,
+      "started": false,
+      "message": "No runnable Spring Boot jar was found or built; functional runtime tests were skipped. Build log tail:\nmvn not found"
+    },
+    "runners": [
+      {
+        "tool": "PLAYWRIGHT",
+        "executed": false,
+        "isSimulated": true,
+        "status": "simulated",
+        "tests_run": 0,
+        "tests_passed": 0,
+        "tests_failed": 0,
+        "duration_sec": 0,
+        "exit_code": 0,
+        "output": "Simulated run for PLAYWRIGHT (Reason: Application not reachable at http://127.0.0.1:58386; start the app manually and re-run.)"
+      },
+      {
+        "tool": "SELENIUM",
+        "executed": false,
+        "isSimulated": true,
+        "status": "simulated",
+        "tests_run": 0,
+        "tests_passed": 0,
+        "tests_failed": 0,
+        "duration_sec": 0,
+        "exit_code": 0,
+        "output": "Simulated run for SELENIUM (Reason: Application not reachable at http://127.0.0.1:58386; start the app manually and re-run.)"
+      }
+    ],
+    "tests_run": 0,
+    "tests_passed": 0,
+    "tests_failed": 0,
+    "externalValidation": {
+      "validationType": "external_browser_api_validation",
+      "toolsValidated": [],
+      "artifacts": [],
+      "trustScore": 0,
+      "genuineExecution": false,
+      "details": {},
+      "status": "no_external_validation",
+      "message": "No external tools were available for genuine test execution. All results are simulated."
+    }
+  },
+  "executionDetails": {
+    "status": "simulated",
+    "tests_run": 0,
+    "tests_passed": 0,
+    "tests_failed": 0,
+    "message": "Functional test scripts generated; no automatic runner executed.",
+    "runners": [
+      {
+        "tool": "PLAYWRIGHT",
+        "executed": false,
+        "isSimulated": true,
+        "status": "simulated",
+        "tests_run": 0,
+        "tests_passed": 0,
+        "tests_failed": 0,
+        "duration_sec": 0,
+        "exit_code": 0,
+        "output": "Simulated run for PLAYWRIGHT (Reason: Application not reachable at http://127.0.0.1:58386; start the app manually and re-run.)"
+      },
+      {
+        "tool": "SELENIUM",
+        "executed": false,
+        "isSimulated": true,
+        "status": "simulated",
+        "tests_run": 0,
+        "tests_passed": 0,
+        "tests_failed": 0,
+        "duration_sec": 0,
+        "exit_code": 0,
+        "output": "Simulated run for SELENIUM (Reason: Application not reachable at http://127.0.0.1:58386; start the app manually and re-run.)"
+      }
+    ],
+    "externalValidation": {
+      "validationType": "external_browser_api_validation",
+      "toolsValidated": [],
+      "artifacts": [],
+      "trustScore": 0,
+      "genuineExecution": false,
+      "details": {},
+      "status": "no_external_validation",
+      "message": "No external tools were available for genuine test execution. All results are simulated."
+    }
+  }
+}

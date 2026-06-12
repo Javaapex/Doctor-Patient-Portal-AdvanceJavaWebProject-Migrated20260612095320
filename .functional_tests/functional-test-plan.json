@@ -1,0 +1,421 @@
+{
+  "strategy": "template_rendered_from_project_profile",
+  "planning": {
+    "mode": "deterministic_profile",
+    "llmEnhanced": false,
+    "schemaVersion": "functional-test-plan.v1",
+    "message": "Generated from static project analysis and stable templates. LLM enhancement can add richer user-flow actions when enabled.",
+    "llmProvider": "groq",
+    "llmMessage": "LLM returned no valid additional functional tests; deterministic plan retained."
+  },
+  "tests": [
+    {
+      "name": "UI route /admin/doctor.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/admin/doctor.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "simulated"
+    },
+    {
+      "name": "Legacy route /admin/doctor.jsp loads",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/admin/doctor.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "simulated"
+    },
+    {
+      "name": "UI route /admin/edit_doctor.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/admin/edit_doctor.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "simulated"
+    },
+    {
+      "name": "Legacy route /admin/edit_doctor.jsp loads",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/admin/edit_doctor.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "simulated"
+    },
+    {
+      "name": "UI route /admin/index.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/admin/index.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "simulated"
+    },
+    {
+      "name": "Legacy route /admin/index.jsp loads",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/admin/index.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "simulated"
+    },
+    {
+      "name": "UI route /admin/patient.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/admin/patient.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "simulated"
+    },
+    {
+      "name": "Legacy route /admin/patient.jsp loads",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/admin/patient.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "simulated"
+    },
+    {
+      "name": "UI route /admin/view_doctor.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/admin/view_doctor.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "simulated"
+    },
+    {
+      "name": "Legacy route /admin/view_doctor.jsp loads",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/admin/view_doctor.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "simulated"
+    },
+    {
+      "name": "UI route /admin_login.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/admin_login.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "simulated"
+    },
+    {
+      "name": "Legacy route /admin_login.jsp loads",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/admin_login.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "simulated"
+    },
+    {
+      "name": "UI route /change_password.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/change_password.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "simulated"
+    },
+    {
+      "name": "Legacy route /change_password.jsp loads",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/change_password.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "simulated"
+    },
+    {
+      "name": "UI route /doctor/comment.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/doctor/comment.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "simulated"
+    },
+    {
+      "name": "Legacy route /doctor/comment.jsp loads",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/doctor/comment.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "simulated"
+    },
+    {
+      "name": "UI route /doctor/edit_profile.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/doctor/edit_profile.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "simulated"
+    },
+    {
+      "name": "Legacy route /doctor/edit_profile.jsp loads",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/doctor/edit_profile.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "simulated"
+    },
+    {
+      "name": "UI route /doctor/index.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/doctor/index.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "simulated"
+    },
+    {
+      "name": "Legacy route /doctor/index.jsp loads",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/doctor/index.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "simulated"
+    },
+    {
+      "name": "UI route /doctor/patient.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/doctor/patient.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "simulated"
+    },
+    {
+      "name": "Legacy route /doctor/patient.jsp loads",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/doctor/patient.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "simulated"
+    },
+    {
+      "name": "UI route /doctor_login.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/doctor_login.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "simulated"
+    },
+    {
+      "name": "Legacy route /doctor_login.jsp loads",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/doctor_login.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "simulated"
+    },
+    {
+      "name": "UI route /index.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/index.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "simulated"
+    },
+    {
+      "name": "Legacy route /index.jsp loads",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/index.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "simulated"
+    },
+    {
+      "name": "UI route /signup.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/signup.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "simulated"
+    },
+    {
+      "name": "Legacy route /signup.jsp loads",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/signup.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "simulated"
+    },
+    {
+      "name": "UI route /user_appointment.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/user_appointment.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "simulated"
+    },
+    {
+      "name": "Legacy route /user_appointment.jsp loads",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/user_appointment.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "simulated"
+    },
+    {
+      "name": "UI route /user_login.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/user_login.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "simulated"
+    },
+    {
+      "name": "Legacy route /user_login.jsp loads",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/user_login.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "simulated"
+    },
+    {
+      "name": "UI route /view_appointment.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/view_appointment.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "simulated"
+    },
+    {
+      "name": "Legacy route /view_appointment.jsp loads",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/view_appointment.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "simulated"
+    }
+  ]
+}
